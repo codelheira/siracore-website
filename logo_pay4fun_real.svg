@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40">
+  <defs>
+    <style>
+      .cls-1 { fill: #ffffff; font-family: 'Inter', 'Roboto', sans-serif; font-weight: 800; font-size: 32px; letter-spacing: -1px; }
+      .cls-2 { fill: #ff6f00; } 
+    </style>
+  </defs>
+  <!-- Text-based approximation of Pay4Fun Logo for high quality transparency -->
+  <text x="5" y="32" class="cls-1">Pay<tspan class="cls-2">4</tspan>Fun</text>
+  <!-- Stylized arrow/curve on the 4 if needed, but text is safer and cleaner -->
+</svg>
